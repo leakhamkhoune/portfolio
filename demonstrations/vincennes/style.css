@@ -1,0 +1,88 @@
+/* Couleurs communes et mise en page */
+:root { --vert: #344538; --creme: #f8f6ef; --ligne: #d7d8cc; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--vert); background: var(--creme); font-family: Arial, sans-serif; }
+header, footer { display: flex; align-items: center; justify-content: space-between; padding: 23px 5%; gap: 22px; }
+.marque { display: flex; align-items: center; gap: 11px; font: bold 24px Georgia, serif; letter-spacing: -1px; }
+a { color: inherit; text-decoration: none; }
+nav { display: flex; gap: 30px; font-size: 14px; }
+nav a:hover, footer a:hover { text-decoration: underline; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid #c47c34; outline-offset: 3px; }
+#presentation { display: grid; grid-template-columns: 44% 56%; background: var(--vert); color: var(--creme); }
+.intro { padding: clamp(38px,4.3vw,76px) 9% clamp(38px,4.3vw,76px) 11.4%; }
+.lieu { margin: 0; color: #e2e6d7; font-size: 15px; }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; }
+h1 { font-size: clamp(56px,6vw,99px); line-height: .98; letter-spacing: -.055em; margin: 26px 0 20px; }
+h1 em { color: #e1e4c5; }
+.accroche { font-size: 16px; line-height: 1.6; max-width: 370px; color: #edf0e6; }
+.bouton { display: inline-flex; align-items: center; gap: 18px; background: var(--creme); color: var(--vert); padding: 14px 20px; border-radius: 4px; font-size: 14px; margin-top: 10px; }
+.bouton span { font-size: 20px; }
+.couverture { margin: 0; display: grid; grid-template-rows: minmax(0, 1fr) auto; min-width: 0; }
+.couverture img { min-height: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+figcaption { background: var(--creme); color: var(--vert); font-size: 12px; padding: 6px 12px; text-align: right; }
+figcaption a { text-decoration: underline; }
+.rubrique { padding: 54px 5%; }
+h2 { margin: 0; font-size: clamp(36px,4vw,60px); letter-spacing: -.05em; }
+article p, .prestations p, #contact p { line-height: 1.55; }
+.logements, .prestations { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 27px; }
+.logements article > img { display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-radius: 7px; }
+.nom-logement { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; margin: 15px 0 4px; }
+.nom-logement h3 { margin: 0; }
+.zoomer { border: 1px solid var(--vert); background: transparent; color: var(--vert); border-radius: 4px; padding: 7px 12px; font: inherit; font-size: 14px; }
+.zoomer:hover { background: var(--vert); color: var(--creme); }
+h3 { font-size: 27px; margin: 15px 0 4px; letter-spacing: -.035em; }
+article p { margin: 0; font-size: 14px; }
+article b { padding: 0 5px; }
+#services { background: #e8ebdf; }
+.prestations > div { border-top: 1px solid #afb8a7; }
+address { font-style: normal; }
+footer { border-top: 1px solid var(--ligne); font-size: 13px; }
+dialog { border: 0; padding: 15px; color: var(--vert); background: var(--creme); width: min(800px,92vw); border-radius: 8px; }
+dialog::backdrop { background: #142017d9; }
+dialog img { display: block; width: 100%; height: min(58vh,500px); object-fit: contain; }
+dialog button { border: 1px solid var(--ligne); border-radius: 50%; width: 40px; height: 40px; color: var(--vert); background: var(--creme); font-size: 22px; }
+#fermer { display: block; margin: 0 0 8px auto; }
+.commandes { display: flex; align-items: center; justify-content: space-between; gap: 10px; text-align: center; }
+@media (max-width: 720px) {
+  header { flex-direction: column; padding: 15px 4%; gap: 14px; }
+  nav { gap: 18px; }
+  #presentation, .logements, .prestations { grid-template-columns: 1fr; }
+  .intro { padding: 32px 6%; }
+  .couverture { height: 300px; }
+  .rubrique { padding: 38px 6%; }
+  footer { flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+summary { cursor: pointer; }
+details { max-width: 400px; }
+
+/* Formulaire de contact */
+#formulaire-contact {
+  display: grid;
+  gap: 8px;
+  max-width: 450px;
+  margin-top: 24px;
+}
+
+#formulaire-contact input,
+#formulaire-contact textarea {
+  font: inherit;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid var(--ligne);
+  border-radius: 4px;
+}
+
+#formulaire-contact button {
+  justify-self: start;
+  background: var(--vert);
+  color: var(--creme);
+  border: 0;
+  border-radius: 4px;
+  font: inherit;
+  padding: 10px 16px;
+}

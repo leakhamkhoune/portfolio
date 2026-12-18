@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le Petit Vincennes · Location d’appartements</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="galerie.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="marque" href="#presentation">Le Petit Vincennes</a>
+  <nav aria-label="Rubriques"><a href="#presentation">Présentation</a><a href="#appartements">Appartements</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+  <!-- Présentation : le lien mène à la rubrique des appartements. -->
+  <section id="presentation">
+    <div class="intro">
+      <p class="lieu">Vincennes, Val-de-Marne</p>
+      <h1>Un petit<br><em>chez-vous</em><br>à Vincennes.</h1>
+      <p class="accroche">Une ville calme et animée à quelques minutes de la capitale.</p>
+      <a class="bouton" href="#appartements">Découvrir les appartements <span aria-hidden="true">↗</span></a>
+    </div>
+    <figure class="couverture"><img src="images/rue.jpg" alt="La rue du Midi à Vincennes, bordée de commerces"><figcaption>Rue du Midi, Vincennes — Photo de <a href="https://commons.wikimedia.org/wiki/File:Rue_Midi_-_Vincennes_(FR94)_-_2020-10-04_-_1.jpg">Chabe01</a></figcaption></figure>
+  </section>
+  <section id="appartements" class="rubrique">
+    <h2>Appartements</h2>
+    <div class="logements">
+      <article>
+        <img src="images/studio.jpg" alt="Coin nuit lumineux avec couchage blanc, commode en bois clair et suspension tressée">
+        <div class="nom-logement">
+          <h3>Le Studio</h3>
+          <button type="button" class="zoomer" aria-label="Zoomer sur la photo : Le Studio">Zoomer</button>
+        </div>
+        <p>Studio <b>·</b> 2 personnes</p>
+      </article>
+      <article>
+        <img src="images/salon.jpg" alt="Séjour avec canapé blanc, coin cuisine et buffet en bois clair">
+        <div class="nom-logement">
+          <h3>Le Deux-Pièces</h3>
+          <button type="button" class="zoomer" aria-label="Zoomer sur la photo : Le Deux-Pièces">Zoomer</button>
+        </div>
+        <p>Appartement <b>·</b> 2 personnes</p>
+      </article>
+      <article>
+        <img src="images/nid.jpg" alt="Canapé-lit blanc et petite table près de la fenêtre du Petit Studio">
+        <div class="nom-logement">
+          <h3>Le Petit Studio</h3>
+          <button type="button" class="zoomer" aria-label="Zoomer sur la photo : Le Petit Studio">Zoomer</button>
+        </div>
+        <p>Studio <b>·</b> 1 personne</p>
+      </article>
+    </div>
+  </section>
+  <section id="services" class="rubrique"><h2>Services</h2><div class="prestations"><div><h3>Linge de maison</h3><p>Draps et serviettes préparés pour votre arrivée.</p></div><div><h3>Cuisine équipée</h3><p>De quoi préparer un café ou cuisiner sur place.</p></div><div><h3>Guide du quartier</h3><p>Une sélection de promenades à découvrir à pied.</p></div></div></section>
+  <section id="contact" class="rubrique">
+    <h2>Contact</h2>
+    <address>
+      <p><strong>Téléphone</strong><br>01 99 00 24 68</p>
+      <p><strong>Adresse de l’agence</strong><br>12, rue Raymond du Temple<br>94300 Vincennes</p>
+    </address>
+
+    <form id="formulaire-contact">
+      <label for="nom">Votre nom</label>
+      <input type="text" id="nom" autocomplete="name" required>
+
+      <label for="email">Votre adresse e-mail</label>
+      <input type="email" id="email" autocomplete="email" required>
+
+      <label for="message">Votre message</label>
+      <textarea id="message" rows="5" required></textarea>
+
+      <button type="submit">Préparer l’e-mail</button>
+    </form>
+  </section>
+</main>
+<footer><a class="marque" href="#presentation">Le Petit Vincennes</a><details><summary>Crédits photographiques</summary><p>Rue du Midi · Chabe01, photographie redimensionnée. <a href="https://commons.wikimedia.org/wiki/File:Rue_Midi_-_Vincennes_(FR94)_-_2020-10-04_-_1.jpg">Original sur Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p><p>Photographies d’intérieur de Max Vakhtbovych sur Pexels · <a href="https://www.pexels.com/photo/6890413/">Le Studio</a>, <a href="https://www.pexels.com/photo/6890397/">Le Deux-Pièces</a> et <a href="https://www.pexels.com/photo/6890412/">Le Petit Studio</a>.</p></details></footer>
+<!-- La galerie s’ouvre sur la photo choisie. -->
+<dialog id="galerie"><button id="fermer" aria-label="Fermer la galerie">×</button><img id="grande-photo" alt=""><div class="commandes"><button id="precedente" aria-label="Photo précédente">←</button><p id="legende" aria-live="polite"></p><button id="suivante" aria-label="Photo suivante">→</button></div></dialog>
+</body>
+</html>
